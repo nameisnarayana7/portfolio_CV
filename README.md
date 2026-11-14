@@ -158,6 +158,7 @@ I'm a Computer Science graduate and aspiring **AI/ML Engineer** passionate about
 
 ---
 
+
 ## 🐍 Contribution Activity
 
 <p align="center">
@@ -165,6 +166,27 @@ I'm a Computer Science graduate and aspiring **AI/ML Engineer** passionate about
 </p>
 
 ---
+
+## 🧩 LeetCode Stats & Coding Streak
+
+<p align="center">
+  <a href="https://leetcode.com/nameisnarayana7/">
+    <img src="https://leetcard.jacoblin.cool/nameisnarayana7?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats and Activity Heatmap" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/nameisnarayana7/">
+    <img src="https://img.shields.io/badge/LeetCode-View%20Profile-orange?style=for-the-badge&logo=leetcode" />
+  </a>
+</p>
+
+<p align="center">
+  💻 Consistently practicing Data Structures & Algorithms  
+  <br/>
+  🎯 Improving problem-solving skills, one problem at a time!
+</p>
+
 
 ## 🤝 Connect With Me
 
