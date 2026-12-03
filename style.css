@@ -213,7 +213,7 @@ nav {
   letter-spacing: .12em;
   text-decoration: none;
 }
-.nav-links { display: flex; gap: 2.5rem; list-style: none; }
+.nav-links { display: flex; gap: clamp(.65rem, 2vw, 2.5rem); list-style: none; }
 .nav-links a {
   font-size: .78rem;
   letter-spacing: .15em;
@@ -644,6 +644,57 @@ h2 em { font-style: normal; color: var(--accent); }
   border-color: rgba(249,115,22,.32);
   background: rgba(249,115,22,.12);
   transform: translateY(-1px);
+}
+
+/* ── Profile Views ── */
+#profile-views {
+  padding: 6rem 3.5rem;
+  border-bottom: 1px solid var(--border);
+  background:
+    radial-gradient(circle at right center, rgba(249,115,22,.1), transparent 28%),
+    linear-gradient(180deg, rgba(255,255,255,.015), transparent 36%);
+}
+.profile-views-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.profile-views-copy h2 { margin-bottom: .75rem; }
+.profile-views-intro {
+  max-width: 470px;
+  font-family: 'DM Mono', monospace;
+  font-size: .82rem;
+  color: var(--muted);
+  line-height: 1.9;
+}
+.profile-views-card {
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .75rem;
+  padding: 1.5rem;
+  border: 1px solid rgba(249,115,22,.2);
+  border-radius: 18px;
+  background: rgba(13,13,13,.55);
+}
+.profile-views-label {
+  font-family: 'DM Mono', monospace;
+  font-size: .68rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.profile-views-counter {
+  display: block;
+  width: auto;
+  height: 32px;
+}
+.profile-views-note {
+  font-family: 'DM Mono', monospace;
+  font-size: .65rem;
+  color: var(--muted);
 }
 
 /* ── Projects ── */
@@ -1531,6 +1582,13 @@ body::after {
 /* ── Responsive ── */
 @media (max-width: 900px) {
   nav { padding: 1.2rem 1.5rem; }
+  .nav-links {
+    max-width: calc(100vw - 7rem);
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    column-gap: .75rem;
+    row-gap: .35rem;
+  }
   #hero {
     grid-template-columns: 1fr;
     padding: 7rem 1.5rem 4rem;
@@ -1558,7 +1616,11 @@ body::after {
   #about { grid-template-columns: 1fr; }
   .about-left { border-right: none; border-bottom: 1px solid var(--border); padding: 4rem 1.5rem; }
   .about-right { padding: 3rem 1.5rem; }
-  #skills, #projects, #experience, #achievements, #analytics, #contact { padding: 4rem 1.5rem; }
+  #skills, #profile-views, #projects, #experience, #achievements, #analytics, #contact { padding: 4rem 1.5rem; }
+  .profile-views-content {
+    align-items: flex-start;
+    flex-direction: column;
+  }
   .skills-head {
     flex-direction: column;
     align-items: flex-start;
