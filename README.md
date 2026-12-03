@@ -49,6 +49,41 @@ I'm a Computer Science graduate and aspiring **AI/ML Engineer** passionate about
   <img src="https://img.shields.io/badge/LightGBM-9ACD32?style=for-the-badge" />
 </p>
 
+### 🧠 Generative AI & Agentic AI
+
+<p>
+  <img src="https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge&logo=google-gemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-2D6A4F?style=for-the-badge&logo=langgraph&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-FF6F61?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-007ACC?style=for-the-badge" />
+</p>
+
+### ⚙️ AI Agents & LLM Application Development
+
+<p>
+  <img src="https://img.shields.io/badge/AI_Agents-6C3483?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tool_Calling-34495E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MCP-00897B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Vector_Databases-4169E1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Embeddings-E67E22?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Semantic_Search-2874A6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FAISS-00A98F?style=for-the-badge" />
+</p>
+
+### 🌐 Backend & AI Integration
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</p>
+
+
 ### 📊 Data Science & Visualization
 <p>
   <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib" />
@@ -200,6 +235,10 @@ I'm a Computer Science graduate and aspiring **AI/ML Engineer** passionate about
   <a href="https://leetcode.com/nameisnarayana7">
     <img src="https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge&logo=leetcode" />
   </a>
+  <a href="https://www.instagram.com/nameisnarayana_/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
 </p>
 
 <p align="center">
